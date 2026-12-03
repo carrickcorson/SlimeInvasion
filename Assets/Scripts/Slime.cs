@@ -11,13 +11,6 @@ public partial class Slime : CharacterBody2D
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
-		// Ensure that the slime has a Polygon2D movement region child
-		if ((GetChildren() == null) || (GetChild(0) is not Polygon2D))
-		{
-			NodePath npath = GetPath();
-			GetTree().Quit();
-			throw new Exception("Expected Polygon2D as child of " + npath);
-		}
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
