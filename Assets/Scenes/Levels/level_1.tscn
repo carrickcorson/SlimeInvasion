@@ -5,15 +5,17 @@
 
 [node name="Level1" unique_id=311493454 instance=ExtResource("1_un3gw")]
 
-[node name="Poop1" parent="PoopManager" parent_id_path=PackedInt32Array(1813681663) index="0" unique_id=1930734793]
-position = Vector2(108, 687)
-
-[node name="Poop2" parent="PoopManager" parent_id_path=PackedInt32Array(1813681663) index="1" unique_id=1987187427]
-position = Vector2(216, 655)
+[node name="PlayerStartPosition" parent="." index="0" unique_id=1851217381]
+position = Vector2(116, 676)
 
 [node name="Poop3" parent="PoopManager" parent_id_path=PackedInt32Array(1813681663) index="2" unique_id=1940250876]
-position = Vector2(171, 671)
+position = Vector2(184, 672)
 
-[node name="Slime1" parent="SlimeManager" parent_id_path=PackedInt32Array(1014542587) index="0" unique_id=1070573016 instance=ExtResource("2_6s2ob")]
+[node name="Slime1" parent="." index="4" unique_id=1070573016]
+position = Vector2(161, 672)
 
-[node name="Polygon2D" type="Polygon2D" parent="SlimeManager/Slime1" index="2" unique_id=581367403]
+[node name="Slime2" parent="." index="5" unique_id=1460047678 instance=ExtResource("2_6s2ob")]
+position = Vector2(208, 688)
+
+[node name="Slime3" parent="." index="6" unique_id=432439696 instance=ExtResource("2_6s2ob")]
+position = Vector2(55, 720)

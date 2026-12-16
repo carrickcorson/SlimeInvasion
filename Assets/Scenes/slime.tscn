@@ -64,7 +64,7 @@ height = 10.0
 
 [node name="Slime" type="CharacterBody2D" unique_id=1070573016]
 collision_layer = 2
-collision_mask = 769
+collision_mask = 768
 script = ExtResource("1_6lmee")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2084696484]
