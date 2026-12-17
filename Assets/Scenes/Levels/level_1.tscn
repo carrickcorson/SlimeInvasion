@@ -1,5 +1,21 @@
 [gd_scene format=3 uid="uid://ccu1ku2jn3gre"]
 
 [ext_resource type="PackedScene" uid="uid://bfw5bij824uws" path="res://Assets/Scenes/Levels/level_template.tscn" id="1_un3gw"]
+[ext_resource type="PackedScene" uid="uid://dar7es2wq87pd" path="res://Assets/Scenes/slime.tscn" id="2_6s2ob"]
 
 [node name="Level1" unique_id=311493454 instance=ExtResource("1_un3gw")]
+
+[node name="PlayerStartPosition" parent="." index="0" unique_id=1851217381]
+position = Vector2(116, 676)
+
+[node name="Poop3" parent="PoopManager" parent_id_path=PackedInt32Array(1813681663) index="2" unique_id=1940250876]
+position = Vector2(184, 672)
+
+[node name="Slime1" parent="." index="4" unique_id=1070573016]
+position = Vector2(161, 672)
+
+[node name="Slime2" parent="." index="5" unique_id=1460047678 instance=ExtResource("2_6s2ob")]
+position = Vector2(208, 688)
+
+[node name="Slime3" parent="." index="6" unique_id=432439696 instance=ExtResource("2_6s2ob")]
+position = Vector2(55, 720)

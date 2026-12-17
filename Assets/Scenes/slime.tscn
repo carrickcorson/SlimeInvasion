@@ -1,95 +1,79 @@
-[gd_scene load_steps=12 format=3 uid="uid://djoru4qybvi1j"]
+[gd_scene format=3 uid="uid://dar7es2wq87pd"]
 
-[ext_resource type="Texture2D" uid="uid://cmxx363navkv0" path="res://Assets/Art/Sprites/green_slime.png" id="1_2d52u"]
-[ext_resource type="Script" uid="uid://b5jec8ftugfwv" path="res://Assets/Scripts/Slime.cs" id="1_5jc4t"]
+[ext_resource type="Script" uid="uid://cspvplehlkdca" path="res://Assets/Scripts/Slime.cs" id="1_6lmee"]
+[ext_resource type="Texture2D" uid="uid://dwlif4n2cfunr" path="res://Assets/Art/Sprites/slime-green_16x16.png" id="2_fqgy7"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bratd"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(0, 0, 8, 8)
+[sub_resource type="AtlasTexture" id="AtlasTexture_jc4hl"]
+atlas = ExtResource("2_fqgy7")
+region = Rect2(0, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_5b0gg"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(0, 8, 8, 8)
+[sub_resource type="AtlasTexture" id="AtlasTexture_fqgy7"]
+atlas = ExtResource("2_fqgy7")
+region = Rect2(16, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_2002g"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(16, 8, 8, 8)
+[sub_resource type="AtlasTexture" id="AtlasTexture_6lmee"]
+atlas = ExtResource("2_fqgy7")
+region = Rect2(0, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_5jc4t"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(0, 0, 8, 8)
+[sub_resource type="AtlasTexture" id="AtlasTexture_pj667"]
+atlas = ExtResource("2_fqgy7")
+region = Rect2(16, 0, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_jayke"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(0, 8, 8, 8)
+[sub_resource type="AtlasTexture" id="AtlasTexture_qp8j0"]
+atlas = ExtResource("2_fqgy7")
+region = Rect2(0, 16, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ppcr1"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(16, 0, 8, 8)
+[sub_resource type="AtlasTexture" id="AtlasTexture_tauvr"]
+atlas = ExtResource("2_fqgy7")
+region = Rect2(16, 16, 16, 16)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_4l1t8"]
-atlas = ExtResource("1_2d52u")
-region = Rect2(8, 0, 8, 8)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_2002g"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_jc4hl"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_bratd")
+"texture": SubResource("AtlasTexture_jc4hl")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_5b0gg")
+"texture": SubResource("AtlasTexture_fqgy7")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
-"speed": 2.0
+"speed": 1.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_2002g")
+"texture": SubResource("AtlasTexture_6lmee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pj667")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qp8j0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tauvr")
 }],
-"loop": true,
-"name": &"jump",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_5jc4t")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jayke")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ppcr1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_4l1t8")
-}],
-"loop": true,
+"loop": 1,
 "name": &"walk",
-"speed": 5.0
+"speed": 3.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d52u"]
-size = Vector2(2, 4)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fqgy7"]
+radius = 3.0
+height = 10.0
 
-[node name="Slime" type="CharacterBody2D"]
+[node name="Slime" type="CharacterBody2D" unique_id=1070573016]
 collision_layer = 2
-script = ExtResource("1_5jc4t")
-metadata/_edit_group_ = true
+collision_mask = 768
+script = ExtResource("1_6lmee")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-sprite_frames = SubResource("SpriteFrames_2002g")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2084696484]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_jc4hl")
 animation = &"idle"
-frame_progress = 0.96462154
-metadata/_edit_group_ = true
+frame_progress = 0.74647105
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, 3)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2082230456]
+position = Vector2(0, -3)
 rotation = 1.5707964
-shape = SubResource("RectangleShape2D_2d52u")
-
-[node name="ChangeDirection" type="Timer" parent="."]
-wait_time = 1.5
-
-[connection signal="timeout" from="ChangeDirection" to="." method="OnChangeDirectionTimeout"]
+shape = SubResource("CapsuleShape2D_fqgy7")
